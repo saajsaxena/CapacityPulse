@@ -1,0 +1,18 @@
+# Runtime dependencies (versions below are the ones the automated tests were run with)
+fastapi==0.163.1
+uvicorn==0.54.0
+sqlalchemy==2.1.8
+alembic==1.20.1
+pydantic==2.14.3
+pydantic-settings==2.16.3
+python-jose==3.5.0
+bcrypt==4.0.1
+pymysql==1.2.4
+cryptography==50.0.2
+openai==3.51.0
+email-validator==2.4.0
+python-multipart==0.0.33
+
+# Test dependencies
+pytest==9.2.0
+httpx==0.28.1
